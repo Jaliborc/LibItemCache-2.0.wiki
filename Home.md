@@ -3,6 +3,7 @@ LibItemCache was designed to provide a common caching system for Bagnon and Comb
 
 ## Usage
 To access LibItemCache methods, simply retrieve it from LibStub:
+
 `local LibItemCache = LibStub('LibItemCache-1.0')`
 
 Check the this [this page](https://github.com/Jaliborc/LibItemCache-1.0/wiki/API_List) for a complete API list.
