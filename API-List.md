@@ -2,6 +2,8 @@
 * works alike [GetItemInfo](http://www.wowpedia.org/API_GetItemInfo). If _bag_ is set to "vault", works alike `GetVoidItemInfo`
 * in both case, return an extra final argument _isCached_, which is true when the information does not come from the server
 
+### :GetItemCount(player, item)
+
 ### :GetBagInfo(player, bag)
 * returns itemLink, count, icon, equipSlot, size, isCached
 * _isCached_ is true when the information does not come from the server
