@@ -8,6 +8,8 @@ Both of them have flaws. For the first, users may end up having several copies o
 ## The solution
 LibItemCache
 
+![LibItemCache explained](Graph.png)
+
 ## An API on steroids
 
 ## Why should I use it?
