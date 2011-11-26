@@ -15,8 +15,7 @@ _* Account thieves usually return no information, as they empty banks, vaults an
 ## An API on steroids
 So, how do you use it? Putting it simple, you use it as if you were simply retrieving the information from the server, not having to regard wether it is available online or cached.
 
-For instance, the method:
-`LibItemCache:GetItemInfo(player, bag, slot)` works exactly like the standard method `GetItemInfo(bag, slot)`, except it allows you to select the player by it's name (if not provided defaults to the current one) and works even if the information is not available from the server (returning an extra final argument, _isCached_, as `true`).
+For instance, the method `LibItemCache:GetItemInfo(player, bag, slot)` works exactly like the standard method `GetItemInfo(bag, slot)`, except it allows you to select the player by it's name (if not provided defaults to the current one) and works even if the information is not available from the server (returning an extra final argument, _isCached_, as `true`).
 
 Even more, if `"vault"` is provided as the _bag_ argument, then the method will behave like `GetVoidItemInfo`.
 
@@ -25,3 +24,6 @@ For that purpose there is BagBrother, the simplest caching system ever made: it 
 Simply include it in your add-on.
 
 ## Supporting other caches
+Support is implemented by making a _wrapper_ file for each caching system. Looking at the existing _wrappers_ code (Caches/*.lua) should be more the enough to understand how to make new ones.
+
+The project is open source, so feel free to fork it!
