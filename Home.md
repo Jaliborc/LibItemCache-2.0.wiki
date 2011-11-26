@@ -13,7 +13,17 @@ LibItemCache provides a simple solution: it handles all the access to informatio
 _* Account thieves usually return no information, as they empty banks, vaults and inventories._
 
 ## An API on steroids
+So, how do you use it? Putting it simple, you use it as if you were simply retrieving the information from the server, not having to regard wether it is available online or cached. For example, the method:
+`LibItemCache:GetItemInfo(player, bag, slot)`
 
-## Why should I use it?
+Works exactly like the standard method
+`GetItemInfo(bag, slot)`
+
+except it allows you to select the player by it's name (if not provided defaults to the current one) and works even if the information is not available from the server (returning an extra final argument, _isCached_, as _true_).
+If "vault" is provided for _bag_, then the method will behave like 
+
+## But you still have to depend on other caching systems
+For that purpose there is BagBrother, the simplest caching system ever made: it simply caches the information when available, and automatically disables itself when other cache system supported by LibItemCache is available.
+Simply include it in your add-on.
 
 ## Supporting other caches
