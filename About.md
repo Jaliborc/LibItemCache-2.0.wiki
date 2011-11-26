@@ -20,7 +20,7 @@ For instance, the method `LibItemCache:GetItemInfo(player, bag, slot)` works exa
 Even more, if `"vault"` is provided as the _bag_ argument, then the method will behave like `GetVoidItemInfo`.
 
 ## But you still have to depend on other caching systems
-For that purpose there is BagBrother, the simplest caching system ever made: it simply caches the information when available, and automatically disables itself when other cache system supported by LibItemCache is available.
+For that purpose there is BagBrother, the simplest caching system ever made: it simply caches the information when available, and automatically disables itself when another cache system supported by LibItemCache is available.
 Simply include it in your add-on.
 
 ## Supporting other caches
