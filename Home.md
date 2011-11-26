@@ -6,7 +6,7 @@ The solution sounds simple: _addons_ much cache the information when it is avail
 Both of them have flaws. For the first, users may end up having several copies of the same data running on their RAM (bad, but not awful) and each developer must code and maintain his own system (OH NO!). For the second, users must download the required dependency separately (hey, users don't have time for that!).
 
 ## The solution
-LibItemCache
+LibItemCache provides a simple solution: it handles all the access to information for the developer. When the data is available from the server, it retrieves it that way. When not, it retrieves it from a caching system.
 
 ![LibItemCache explained](https://github.com/Jaliborc/LibItemCache-1.0/wiki/Graph.png)
 
