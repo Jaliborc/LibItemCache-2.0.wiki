@@ -10,6 +10,8 @@ LibItemCache provides a simple solution: it handles all the access to informatio
 
 ![LibItemCache explained](https://github.com/Jaliborc/LibItemCache-1.0/wiki/Graph.png)
 
+_* Account Thieves usually return no information, as they empty banks, vaults and inventories._
+
 ## An API on steroids
 
 ## Why should I use it?
