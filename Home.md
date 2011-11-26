@@ -8,7 +8,7 @@ Both of them have flaws. For the first, users may end up having several copies o
 ## The solution
 LibItemCache
 
-![LibItemCache explained](Graph.png)
+![LibItemCache explained](https://github.com/Jaliborc/LibItemCache-1.0/wiki/Graph.png)
 
 ## An API on steroids
 
