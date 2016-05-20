@@ -25,5 +25,3 @@ Simply include it in your add-on.
 
 ## Supporting other caches
 Support is implemented by making a _wrapper_ file for each caching system. Looking at the existing _wrappers_ code (Caches/*.lua) should be more the enough to understand how to make new ones. If you need extra help, feel free to contact me.
-
-The project is open source, so feel free to fork it!
