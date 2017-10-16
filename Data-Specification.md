@@ -23,9 +23,24 @@ Meanwhile, for a character, the current possibilities are:
 
 :warning: Note that both tabs of the void storage are considered a single bag of 180 slots.
 
-
-
 # Data Structures
 ### Item Data
+| Field | Type | Description |
+| --- | --- | --- |
+| id | number | The item's ID number. |
+| link | string |  A hyperlink for the item | 
+| icon | string |  Path to an icon texture for the item. | 
+| name | string |  Name of the item |
+| quality | number |  Quality (rarity) level of the item. | 
+| level | number |  Internal level of the item. | 
+| required | number |  Minimum character level required to use or equip the item. | 
+| class | number | Item class ID. | 
+| subclass | number | Item subclass ID. | 
+| stack | number |  Maximum stack size for the item. | 
+| count | number |  Current stack size for the item. | 
+| slot | number | Equipment slot ID that the item can go into. | 
+| price | number |  Price an NPC vendor will pay to buy the item from the player. |
+
+
 ### Bag Data
 ### Owner Data
