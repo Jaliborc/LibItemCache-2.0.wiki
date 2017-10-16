@@ -1,0 +1,1 @@
+This is the _LibItemCache-2.0_ wiki. [Wiki Home](https://github.com/Jaliborc/LibItemCache-2.0/wiki)
