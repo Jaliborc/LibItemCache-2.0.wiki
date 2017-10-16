@@ -1,7 +1,7 @@
 # LibItemCache :floppy_disk:
 **Using the Library**  
-[API](Home)  
-[Data Types](Data-Types)  
+[API](API)  
+[Data Specification](Data-Specification)  
 [Advanced Uses](Advanced-API)  
 
 **Exposing your Cache**  
