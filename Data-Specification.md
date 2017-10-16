@@ -24,7 +24,7 @@ Meanwhile, for a character, the current possibilities are:
 :warning: Note that both tabs of the void storage are considered a single bag of 180 slots.
 
 # Data Structures
-All the function part of the [query API](API) return information in the form of tables. Not only this makes code more readable, due to the large amount of variables being returned, it also makes it possible for caches to add their own fields to the data, if they have additional information we did not think of including.
+All the function part of the [query API](API#query-api) return information in the form of tables. Not only this makes code more readable, due to the large amount of variables being returned, it also makes it possible for caches to add their own fields to the data, if they have additional information we did not think of including.
 
 ### Item Data
 | Field | Type | Description |
