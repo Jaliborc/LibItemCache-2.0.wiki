@@ -1,3 +1,5 @@
+LibItemCache establishes a few data types that are central to the library's functionality - identifiers for entities and containers, and data structures for function returns. This page describes all of them.
+
 # Identifiers
 ### ownerID
 When designing LibItemCache, a major goal was to make owners easily identifiable with a single variable, while making sure that variable is human readable.
