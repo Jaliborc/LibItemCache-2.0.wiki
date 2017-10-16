@@ -56,3 +56,13 @@ An extension of item data, bag data features the same fields with minor modifica
 | remainingWithdrawals | number | Number of withdrawals remaining to your character (guild bank only). |
 
 ### Owner Data
+| Field | Type | Description |
+| --- | --- | --- |
+| cached | boolean | Whether the information came live from the server or from a cache. |
+| isguild | boolean | Whether the owner is a guild or a character. |
+| money | number | Amount of copper owned by the entity. |
+| faction | string | English name of the owner's faction. |
+| guild | string | Name of the guild the owner belongs to (character only). |
+| class | number | Class ID of the owner (character only). |
+| gender | number | Gender ID of the owner (character only). |
+| race | number | Race ID of the owner (character only). |
