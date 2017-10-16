@@ -43,4 +43,11 @@ Meanwhile, for a character, the current possibilities are:
 
 
 ### Bag Data
+An extension of item data, bag data features the same fields with minor modifications and additions:
+
+| Field | Type | Description |
+| --- | --- | --- |
+| count | number |  The number of item slots in this container. | 
+| free | number |  The number of empty item slots in this container. | 
+
 ### Owner Data
