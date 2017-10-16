@@ -1,4 +1,4 @@
-# LibItemCache-2.0
+# Item Cache 2.0
 **Using the Library**  
 [API](Home)  
 [Data Types](Data-Types)  
