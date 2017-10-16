@@ -30,14 +30,13 @@ Meanwhile, for a character, the current possibilities are:
 | id | number | The item's ID number. |
 | link | string |  A hyperlink for the item | 
 | icon | string |  Path to an icon texture for the item. | 
-| name | string |  Name of the item |
 | quality | number |  Quality (rarity) level of the item. | 
-| level | number |  Internal level of the item. | 
-| required | number |  Minimum character level required to use or equip the item. | 
-| class | number | Item class ID. | 
-| subclass | number | Item subclass ID. | 
-| stack | number |  Maximum stack size for the item. | 
 | count | number |  Current stack size for the item. | 
+| locked | boolean | Whether the item is currently locked from being moved. |
+| recent | boolean | Whether the item has recently been stored (void storage only).  |
+| filtered | boolean | Whether the item is filtered out using the Blizzard item filtering system. |
+| readable | boolean | Whether the item can be read. |
+| lootable | boolean | Whether the item can be opened for loot. |
 | worthless | boolean |  Whether the item can't be sold at an NPC vendor. |
 | cached | boolean | Whether the information came live from the server or from a cache. |
 
