@@ -24,6 +24,7 @@ print(info.icon, info.free)
 #### `:GetItemInfo(ownerID, bagID, slot)`
 Similarly to `:GetBagInfo`, returns an information [data structure](Data-Specification#item-data) about the requested item slot.
 
+## Listing API
 #### `:IterateOwners()`
 Returns a [stateless iterator](https://www.lua.org/pil/7.3.html) over all the cached onwers (players and guilds) that belong to the current realm being played on, or to realms the current one is connected to.
 
