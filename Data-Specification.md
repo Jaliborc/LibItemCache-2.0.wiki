@@ -39,7 +39,7 @@ Meanwhile, for a character, the current possibilities are:
 | stack | number |  Maximum stack size for the item. | 
 | count | number |  Current stack size for the item. | 
 | worthless | boolean |  Whether the item can't be sold at an NPC vendor. |
-
+| cached | boolean | Whether the information came live from the server or from a cache. |
 
 ### Bag Data
 An extension of item data, bag data features the same fields with minor modifications and additions:
