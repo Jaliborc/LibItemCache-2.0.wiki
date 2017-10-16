@@ -4,7 +4,7 @@ It is strictly better than using Blizzard's API though, because it allows you to
 
 
 ## Query API
-#### `:GetOwnerInfo(owner)`
-#### `:GetBagInfo(owner, bag)`
-#### `:GetItemInfo(owner, bag, slot)`
+#### `:GetOwnerInfo(ownerID)`
+#### `:GetBagInfo(ownerID, bagID)`
+#### `:GetItemInfo(ownerID, bagID, slot)`
 #### `:IterateOwners()`
