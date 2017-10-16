@@ -1,4 +1,4 @@
-# Item Cache 2.0 :floppy_disk:
+# LibItemCache :floppy_disk:
 **Using the Library**  
 [API](Home)  
 [Data Types](Data-Types)  
