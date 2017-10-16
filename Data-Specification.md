@@ -38,8 +38,7 @@ Meanwhile, for a character, the current possibilities are:
 | subclass | number | Item subclass ID. | 
 | stack | number |  Maximum stack size for the item. | 
 | count | number |  Current stack size for the item. | 
-| slot | number | Equipment slot ID that the item can go into. | 
-| price | number |  Price an NPC vendor will pay to buy the item from the player. |
+| worthless | boolean |  Whether the item can't be sold at an NPC vendor. |
 
 
 ### Bag Data
@@ -49,5 +48,11 @@ An extension of item data, bag data features the same fields with minor modifica
 | --- | --- | --- |
 | count | number |  The number of item slots in this container. | 
 | free | number |  The number of empty item slots in this container. | 
+| slot | number | Equipment slot ID of this container (1 to 11 only). |
+| owned | boolean | Whether access to this container has been purchased (-2 and 5-11 only). |
+| viewable | boolean | Whether the container can be viewed by your character (guild bank only). | 
+| canDeposit | boolean | Whether your character can deposit items in this container (guild bank only). |
+| numWithdrawals | number | Maximum number of withdrawals your character can do (guild bank only). |
+| remainingWithdrawals | number | Number of withdrawals remaining to your character (guild bank only). |
 
 ### Owner Data
