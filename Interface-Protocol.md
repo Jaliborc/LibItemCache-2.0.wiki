@@ -15,4 +15,19 @@ end
 :warning: The field `IsItemCache` needs to be set to true. This will inform LibItemCache to search this library for the protocol methods.
 
 # Protocol Methods
+These are the methods that LibItemCache will use if found in an interface.
 
+## Owners
+### :GetPlayer(realm, name)
+### :GetGuild(realm, name)
+
+## Containers
+### :GetBag(realm, player, bagID)
+### :GetGuildTab(realm, guild, tabID)
+
+## Items
+### :GetItem(realm, player, bag, slot)
+### :GetVoidItem(realm, player, slot)
+### :GetGuildItem(realm, guild, tab, slot)
+
+## Iterators
