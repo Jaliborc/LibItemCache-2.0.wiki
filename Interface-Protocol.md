@@ -31,3 +31,5 @@ These are the methods that LibItemCache will use if found in an interface.
 ### :GetGuildItem(realm, guild, tab, slot)
 
 ## Iterators
+### :GetPlayers(realm)
+### :GetGuilds(realm)
