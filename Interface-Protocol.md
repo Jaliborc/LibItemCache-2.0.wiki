@@ -18,7 +18,9 @@ end
 The following is a list of the methods that LibItemCache will use if found in an interface.
 
 ## Players
-### :GetPlayer(realm, name)
+### :GetPlayer(realm, player)
+Takes in a realm name and the name of a character. Must return an [owner data structure](Data-Specification#owner-data) or nil. The structure does not need to declare all the fields and LibItemCache will  complete fields as best as it can, such as `cached` or `isguild`.
+
 ### :GetBag(realm, player, bagID)
 ### :GetItem(realm, player, bag, slot)
 ### :GetEquipment(realm, player, slot)
@@ -26,7 +28,11 @@ The following is a list of the methods that LibItemCache will use if found in an
 ### :GetPlayers(realm)
 
 ## Guilds
+The protocol for guilds mirrors very closely the one for players described above.
+
 ### :GetGuild(realm, name)
+Same as `:GetPlayer`, but takes in a guild name instead one of a player.
+
 ### :GetGuildTab(realm, guild, tabID)
 ### :GetGuildItem(realm, guild, tab, slot)
 ### :GetGuilds(realm)
