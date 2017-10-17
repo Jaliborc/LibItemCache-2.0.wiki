@@ -17,19 +17,15 @@ end
 # Protocol Methods
 These are the methods that LibItemCache will use if found in an interface.
 
-## Owners
 ### :GetPlayer(realm, name)
 ### :GetGuild(realm, name)
 
-## Containers
 ### :GetBag(realm, player, bagID)
 ### :GetGuildTab(realm, guild, tabID)
 
-## Items
 ### :GetItem(realm, player, bag, slot)
 ### :GetVoidItem(realm, player, slot)
 ### :GetGuildItem(realm, guild, tab, slot)
 
-## Iterators
 ### :GetPlayers(realm)
 ### :GetGuilds(realm)
