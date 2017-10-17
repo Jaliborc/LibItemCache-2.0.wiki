@@ -22,7 +22,7 @@ The following is a list of the methods that LibItemCache will use if found in an
 Takes in a realm name and the name of a character. Must return an [owner data structure](Data-Specification#owner-data) or nil. The structure does not need to declare all the fields as LibItemCache will  complete fields, such as `cached` or `isguild`, as best as it can.
 
 ### :GetBag(realm, player, bagID)
-Takes in a realm name, the name of a character and a [bagID](Data-Specification#bagid). Must return a [bag data structure](Data-Specification#bag-data) or nil. In the case of customizable container slots, the field `link` can be nil, an incomplete [hyperlink](https://wow.gamepedia.com/ItemLink) or even an incomplete [item string](https://wow.gamepedia.com/ItemString). LibItemCache will then use either the `link` or `id` fields to reconstruct information about the container item.
+Takes in a realm name, the name of a character and a [bag slot ID](https://wow.gamepedia.com/BagId). Must return a [bag data structure](Data-Specification#bag-data) or nil. In the case of customizable container slots, the field `link` can be nil, an incomplete [hyperlink](https://wow.gamepedia.com/ItemLink) or even an incomplete [item string](https://wow.gamepedia.com/ItemString). LibItemCache will then use either the `link` or `id` fields to reconstruct information about the container item.
 
 ### :GetItem(realm, player, bag, slot)
 Takes in a realm name, the name of a character, a [bag slot ID](https://wow.gamepedia.com/BagId) and the item slot number. Must return an [item data structure](Data-Specification#item-data) or nil. Just as above, information can be reconstructed from an incomplete `link`.
@@ -43,5 +43,9 @@ The protocol for guilds mirrors very closely the one for players described above
 Same as `:GetPlayer`, but takes in a guild name instead one of a player.
 
 ### :GetGuildTab(realm, guild, tabID)
+Same as `:GetBag`, but takes in a guild name and a guild tab ID instead of of a character name and a bag ID. Expects [bag data](Data-Specification#bag-data) regarding the guild bank tab.
+
 ### :GetGuildItem(realm, guild, tab, slot)
+Same as `:GetItem`, but takes in a guild name and a guild tab ID instead of of a character name and a bag ID. Expects [item data](Data-Specification#item-data) regarding the guild bank item slot.
+
 ### :GetGuilds(realm)
