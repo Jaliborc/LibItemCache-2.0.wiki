@@ -9,6 +9,9 @@ function interface:GetGuildItem(realm, guild, tab, slot)
     return {id = 6948} -- always return an hearthstone
 end 
 ````
+
+:bulb: An _interface_ does not need to implement all of the protocol methods. LibItemCache will seamlessly use any number of methods you declare, and look for other implementations in other interfaces of the ones you do not.
+
 :warning: The field `IsItemCache` needs to be set to true. This will inform LibItemCache to search this library for the protocol methods.
 
 # Protocol Methods
