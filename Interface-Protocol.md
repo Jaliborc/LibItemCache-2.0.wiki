@@ -15,7 +15,7 @@ end
 :warning: The field `IsItemCache` needs to be set to true. This will inform LibItemCache to search this library for the protocol methods.
 
 # Protocol Methods
-These are the methods that LibItemCache will use if found in an interface.
+The following is a list of the methods that LibItemCache will use if found in an interface.
 
 ## Players
 ### :GetPlayer(realm, name)
