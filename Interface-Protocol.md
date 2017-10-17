@@ -49,3 +49,4 @@ Same as `:GetBag`, but takes in a guild name and a guild tab ID instead of of a 
 Same as `:GetItem`, but takes in a guild name and a guild tab ID instead of of a character name and a bag ID. Expects [item data](Data-Specification#item-data) regarding the guild bank item slot.
 
 ### :GetGuilds(realm)
+Takes in a realm name. Must return a [stateless iterator](https://www.lua.org/pil/7.3.html) over the known guilds in that realm or nil.
