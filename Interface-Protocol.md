@@ -19,11 +19,17 @@ The following is a list of the methods that LibItemCache will use if found in an
 
 ## Players
 ### :GetPlayer(realm, player)
-Takes in a realm name and the name of a character. Must return an [owner data structure](Data-Specification#owner-data) or nil. The structure does not need to declare all the fields and LibItemCache will  complete fields as best as it can, such as `cached` or `isguild`.
+Takes in a realm name and the name of a character. Must return an [owner data structure](Data-Specification#owner-data) or nil. The structure does not need to declare all the fields as LibItemCache will  complete fields, such as `cached` or `isguild`, as best as it can.
 
 ### :GetBag(realm, player, bagID)
+Takes in a realm name, the name of a character and a [bagID](Data-Specification#bagid). Must return a [bag data structure](Data-Specification#bag-data) or nil. In the case of customizable container slots, the field `link` can be nil, an incomplete [hyperlink](https://wow.gamepedia.com/ItemLink) or even an incomplete [item string](https://wow.gamepedia.com/ItemString). LibItemCache will use either the `link` or `id` fields to reconstruct information about the container item.
+
 ### :GetItem(realm, player, bag, slot)
+Takes in a realm name, the name of a character, a [bag slot ID](https://wow.gamepedia.com/BagId) and the item slot number. 
+
 ### :GetEquipment(realm, player, slot)
+Just as above, but expects information 
+
 ### :GetVoidItem(realm, player, slot)
 ### :GetPlayers(realm)
 
