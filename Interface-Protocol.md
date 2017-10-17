@@ -28,10 +28,10 @@ Takes in a realm name, the name of a character and a [bagID](Data-Specification#
 Takes in a realm name, the name of a character, a [bag slot ID](https://wow.gamepedia.com/BagId) and the item slot number. Must return an [item data structure](Data-Specification#item-data) or nil. Just as above, information can be reconstructed from an incomplete `link`.
 
 ### :GetEquipment(realm, player, slot)
-Just as above, but expects [item data](Data-Specification#item-data) regarding a character's equipment slot.
+Just as `:GetItem`, but expects [item data](Data-Specification#item-data) regarding a character's equipment slot.
 
 ### :GetVoidItem(realm, player, slot)
-Just as above, but expects [item data](Data-Specification#item-data) regarding a character's void storage.
+Just as `:GetItem`, but expects [item data](Data-Specification#item-data) regarding a character's void storage.
 
 ### :GetPlayers(realm)
 Takes in a realm name. Must return a [stateless iterator](https://www.lua.org/pil/7.3.html) over the playable characters in that realm or nil.
