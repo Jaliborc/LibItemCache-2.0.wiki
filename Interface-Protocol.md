@@ -25,6 +25,7 @@ These are the methods that LibItemCache will use if found in an interface.
 
 ### :GetItem(realm, player, bag, slot)
 ### :GetVoidItem(realm, player, slot)
+### :GetEquipment(realm, player, slot)
 ### :GetGuildItem(realm, guild, tab, slot)
 
 ### :GetPlayers(realm)
