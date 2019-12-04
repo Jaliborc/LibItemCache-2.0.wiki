@@ -6,7 +6,7 @@ It is strictly better than using Blizzard's API though, because it allows you to
 #### `:GetOwnerInfo(ownerID)`
 Returns [information](Data-Specification#owner-data) about the requested _owner_, such as class, gender and money owned, given a valid [ownerID](Data-Specification#ownerid). An _owner_ is an in-game entity that possesses items - currently, a character or a guild.
 
-````
+````lua
 local info = LibStub('LibItemCache-2.0'):GetOwnerInfo('Smartypants')
 print(info.money)
 ````
@@ -16,7 +16,7 @@ print(info.money)
 #### `:GetBagInfo(ownerID, bagID)`
 Returns an information [data structure](Data-Specification#bag-data) about the requested bag. Note that the Void Storage is considered a bag as well, and that guild bank tabs are considered bags owned by the guild. See more in [bagID](Data-Specification#bagid).
 
-````
+````lua
 local info = LibStub('LibItemCache-2.0'):GetOwnerInfo('Smartypants', 1)
 print(info.icon, info.free)
 ````
@@ -28,7 +28,7 @@ Similarly to `:GetBagInfo`, returns an information [data structure](Data-Specifi
 #### `:IterateOwners()`
 Returns a [stateless iterator](https://www.lua.org/pil/7.3.html) over all the cached onwers (players and guilds) that belong to the current realm being played on, or to realms the current one is connected to.
 
-````
+````lua
 for ownerID in LibStub('LibItemCache-2.0'):IterateOwners() do
   print(ownerID)
 end
