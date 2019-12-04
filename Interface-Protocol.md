@@ -14,10 +14,9 @@ end
 
 :warning: The field `IsItemCache` needs to be set to true. This will inform LibItemCache to search this library for the protocol methods.
 
-# Protocol Methods
+# Player Protocol Methods
 The following is a list of the methods that LibItemCache will use if found in an interface.
 
-## Players
 ### `:GetPlayer(realm, player)`
 Takes in a realm name and the name of a character. Must return an [owner data structure](Data-Specification#owner-data) or nil. The structure does not need to declare all the fields as LibItemCache will  complete fields, such as `cached` or `isguild`, as best as it can.
 
@@ -36,7 +35,7 @@ Just as `:GetItem`, but expects [item data](Data-Specification#item-data) regard
 ### `:GetPlayers(realm)`
 Takes in a realm name. Must return a [stateless iterator](https://www.lua.org/pil/7.3.html) over the playable characters in that realm or nil.
 
-## Guilds
+# Guilds Protocol Methods
 The protocol for guilds mirrors very closely the one for players described above.
 
 ### `:GetGuild(realm, name)`
