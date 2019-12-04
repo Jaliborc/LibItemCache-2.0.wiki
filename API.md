@@ -33,3 +33,9 @@ for ownerID in LibStub('LibItemCache-2.0'):IterateOwners() do
   print(ownerID)
 end
 ````
+
+# Location API
+:warning: Section is currently not documented.
+
+# Static API
+:warning: Section is currently not documented.
